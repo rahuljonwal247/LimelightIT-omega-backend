@@ -1,0 +1,12 @@
+{
+  "name": "omega-sse-server",
+  "version": "1.0.0",
+  "description": "SSE server for M-OMEGA-001 device stream",
+  "main": "live_sse_server.js",
+  "scripts": {
+    "start": "node live_sse_server.js"
+  },
+  "keywords": ["sse", "iot", "streaming"],
+  "author": "",
+  "license": "MIT"
+}
